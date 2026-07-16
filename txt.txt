@@ -1,2 +1,3 @@
 // Refactored the main loop for better memory efficiency.
 // Optimized the query response time by restructuring the data payload.
+// Fixed a potential memory leak located in the parsing function.
